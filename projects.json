@@ -275,7 +275,7 @@
     "flavour": "A meta-system for creative sanity",
     "context": "The scaffold itself - this very tracking hub. Schema, GitHub project, energy scales, and the dashboard you're reading. Turning creative explosion into organized, patterned output.",
     "last_work": "Built the observatory dashboard - two-column Meta|Projects split, energy scales, and the live Pages site.",
-    "last_commit_date": "2026-11-25",
+    "last_commit_date": "2026-11-28",
     "public_url": "",
     "public_label": ""
   },
@@ -655,7 +655,7 @@
     "flavour": "Process as code",
     "context": "SOPs and operational docs, version-controlled. The meta layer that keeps everything else reproducible.",
     "last_work": "Setting up a project's working session became part of project creation; two process ideas parked for a later talk; the settings update still waits on a decision.",
-    "last_commit_date": "2026-11-24",
+    "last_commit_date": "2026-11-28",
     "public_url": "https://maerlined.github.io/sop-slop-showcase/",
     "public_label": "showcase"
   },
@@ -714,8 +714,8 @@
     "energy_cost": "rewarding",
     "flavour": "A home for everything Twine: writing interactive stories, with Claude taking over the busywork.",
     "context": "Open-ended, no expectations: anything to do with Twine lives here, including working out what Claude can help with.",
-    "last_work": "Placed in kaleidoscope; repo set up.",
-    "last_commit_date": "2026-11-25",
+    "last_work": "First course drafts and worksheets built; the import path into Twine is settled.",
+    "last_commit_date": "2026-11-28",
     "public_url": "",
     "public_label": ""
   },
