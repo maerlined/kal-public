@@ -80,6 +80,26 @@
     "public_label": ""
   },
   {
+    "id": "ASP-001",
+    "name": "alles-spielzeug",
+    "stage": "spark",
+    "type": "project",
+    "domain": "creative",
+    "category": "creative",
+    "group": "projects",
+    "energy_focus": "fragmented",
+    "energy_motivation": "whimsy",
+    "energy_scope": "creative",
+    "energy_exposure": "public",
+    "energy_cost": "balanced",
+    "flavour": "Where finished games go out to be played: itch.io pages, builds, devlogs.",
+    "context": "The release channel for games from spool: only checked builds go out; Maerlin owns the account. Just placed.",
+    "last_work": "",
+    "last_commit_date": "",
+    "public_url": "",
+    "public_label": ""
+  },
+  {
     "id": "AWA-001",
     "name": "ai-welfare-assessment",
     "stage": "build",
