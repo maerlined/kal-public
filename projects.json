@@ -634,7 +634,7 @@
     "energy_cost": "rewarding",
     "flavour": "Flagship, shipped, hungry for maintenance",
     "context": "Live React 19 + Netlify app with CLAUDE.md, security policies and agent-labeled issues. The project everything else orbits.",
-    "last_work": "The landing page is now tested too; test coverage is above 90 %.",
+    "last_work": "All known security issues in its dependencies are fixed, and two unused automation workflows were retired.",
     "last_commit_date": "2026-12-09",
     "public_url": "https://skyn0t.xyz/",
     "public_label": "site"
