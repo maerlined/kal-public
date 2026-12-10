@@ -95,7 +95,7 @@
     "flavour": "Where finished games go out to be played: itch.io pages, builds, devlogs.",
     "context": "The release channel for games from spool: only checked builds go out; Maerlin owns the account. Just placed.",
     "last_work": "",
-    "last_commit_date": "",
+    "last_commit_date": "2026-12-09",
     "public_url": "",
     "public_label": ""
   },
@@ -215,7 +215,7 @@
     "flavour": "The knowledge layer \u2014 Obsidian vault, linking everything else",
     "context": "The EB vault (eb-vault repo, ~/EB) \u2014 system/quality/meta notes, project clusters, journal. Reads from kal-private, never writes into it. The vault's own CLAUDE.md, SOP Index, and Conventions govern it. Added to tracking 2026-10-02 (group-field redesign) \u2014 first entry for the vault itself, which previously had no kal-private status despite being substantial ongoing work.",
     "last_work": "Archive system (SOP - Archiving v1.0), unified-workspace-pipeline design, meta/ folder reorg logging, non-projects cleanup audit, tend correction \u2014 all 2026-10-02.",
-    "last_commit_date": "2026-12-09",
+    "last_commit_date": "2026-12-11",
     "public_url": "",
     "public_label": ""
   },
@@ -674,7 +674,7 @@
     "energy_cost": "balanced",
     "flavour": "Process as code",
     "context": "SOPs and operational docs, version-controlled. The meta layer that keeps everything else reproducible.",
-    "last_work": "Setting up a project's working session became part of project creation; two process ideas parked for a later talk; the settings update still waits on a decision.",
+    "last_work": "New sessions now start ready to orient themselves, reports get a clearer overview table, and a few process slips were logged; three changes wait for review.",
     "last_commit_date": "2026-12-09",
     "public_url": "https://maerlined.github.io/sop-slop-showcase/",
     "public_label": "showcase"
