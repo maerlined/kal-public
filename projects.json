@@ -295,7 +295,7 @@
     "flavour": "A meta-system for creative sanity",
     "context": "The scaffold itself - this very tracking hub. Schema, GitHub project, energy scales, and the dashboard you're reading. Turning creative explosion into organized, patterned output.",
     "last_work": "Built the observatory dashboard - two-column Meta|Projects split, energy scales, and the live Pages site.",
-    "last_commit_date": "2026-12-09",
+    "last_commit_date": "2026-12-11",
     "public_url": "",
     "public_label": ""
   },
@@ -675,7 +675,7 @@
     "flavour": "Process as code",
     "context": "SOPs and operational docs, version-controlled. The meta layer that keeps everything else reproducible.",
     "last_work": "New sessions now start ready to orient themselves, reports get a clearer overview table, and a few process slips were logged; three changes wait for review.",
-    "last_commit_date": "2026-12-09",
+    "last_commit_date": "2026-12-11",
     "public_url": "https://maerlined.github.io/sop-slop-showcase/",
     "public_label": "showcase"
   },
@@ -874,8 +874,8 @@
     "energy_cost": "balanced",
     "flavour": "Who I am in the research space, in one place.",
     "context": "My research identity, kept current: what I work on, make, publish and present, and who I work with. Funding and collaboration draw on it.",
-    "last_work": "Overview page refreshed with the new plan and timeline; the creative line now points to its own catch-all project.",
-    "last_commit_date": "2026-11-25",
+    "last_work": "Started a dated comparison of workflow ideas against tool releases, and planned a new schedule after the course pushed everything back by a month or two.",
+    "last_commit_date": "2026-12-11",
     "public_url": "",
     "public_label": ""
   },
