@@ -194,7 +194,7 @@
     "energy_cost": "balanced",
     "flavour": "A temporary shared link page for a group: everyone adds their handles once, everyone can connect with everyone.",
     "context": "New spark; no repo yet.",
-    "last_work": "Placed in kaleidoscope.",
+    "last_work": "Picked its first app, a shared page for a course group, and where it will be hosted.",
     "last_commit_date": "",
     "public_url": "",
     "public_label": ""
@@ -394,7 +394,7 @@
     "energy_cost": "rewarding",
     "flavour": "A token-burn critter pet",
     "context": "A Claude API token/cost tracker with a Tamagotchi dino that grows fat on your spend and explodes if you ignore warnings. The fun one.",
-    "last_work": "The dino now lives in the terminal tab bar and is ready for the assistant's status line.",
+    "last_work": "The dino now shows in the assistant's status line, and a stranger review shaped the plan for a public release.",
     "last_commit_date": "2026-12-15",
     "public_url": "https://maerlined.github.io/no-ethical-consumption-showcase/",
     "public_label": "showcase"
