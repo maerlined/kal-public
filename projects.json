@@ -394,7 +394,7 @@
     "energy_cost": "rewarding",
     "flavour": "A token-burn critter pet",
     "context": "A Claude API token/cost tracker with a Tamagotchi dino that grows fat on your spend and explodes if you ignore warnings. The fun one.",
-    "last_work": "The dino now shows in the assistant's status line, and a stranger review shaped the plan for a public release.",
+    "last_work": "Made the dino installable as a small command with tests running on every change, and wrote the docs for a newcomer; the licence is chosen.",
     "last_commit_date": "2026-12-15",
     "public_url": "https://maerlined.github.io/no-ethical-consumption-showcase/",
     "public_label": "showcase"
