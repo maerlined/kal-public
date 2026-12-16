@@ -74,7 +74,7 @@
     "energy_cost": "balanced",
     "flavour": "The shape of collaboration, over time",
     "context": "Visualizes Claude-assisted work as a timeline (Jupyter + p5.js). Feeds on session extracts and skill-issue quality data.",
-    "last_work": "Widened to ask which working habits and rules actually help, with older records added and a first round of results.",
+    "last_work": "Added small read-only tools that watch new releases and check that saved records are still intact.",
     "last_commit_date": "2026-12-16",
     "public_url": "",
     "public_label": ""
@@ -694,7 +694,7 @@
     "energy_cost": "balanced",
     "flavour": "Process as code",
     "context": "SOPs and operational docs, version-controlled. The meta layer that keeps everything else reproducible.",
-    "last_work": "Every install now lands in one log, pushes get a privacy check first, and public docs show only what is true now.",
+    "last_work": "Added stricter rules for unattended work, a guard for merges, and a check for project notes.",
     "last_commit_date": "2026-12-16",
     "public_url": "https://maerlined.github.io/sop-slop-showcase/",
     "public_label": "showcase"
